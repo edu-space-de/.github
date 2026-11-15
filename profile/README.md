@@ -28,6 +28,14 @@ Wir veröffentlichen hier Übungs- und Beispielprojekte, sobald sie fertig und f
 | ---------- | ------------- |
 | [**ki-projekt-template**](https://github.com/edu-space-de/ki-projekt-template) | Vorlage für KI-gestützte Teamprojekte im Studium (Claude Code, Cursor, Copilot, Codex), MIT-Lizenz |
 
+## Wo Sie was finden
+
+| Konto | Was Sie dort finden |
+| ----- | ------------------- |
+| [**edu-space-de**](https://github.com/edu-space-de) (hier) | Lehr- und Übungsmaterial für Teilnehmende und Studierende |
+| [**contic-de**](https://github.com/contic-de) | Werkzeuge aus Beratung und IT (CONTIC) |
+| [**gseilheimer**](https://github.com/gseilheimer) | Beiträge und Forks bei Projekten Dritter, persönliche Repositories von Gilbert Seilheimer |
+
 ## Kontakt
 
 Website: <https://edu-space.de?mtm_source=github&mtm_medium=profil> · Impressum: <https://edu-space.de/impressum>
