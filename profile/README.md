@@ -34,6 +34,7 @@ Wir veröffentlichen hier Übungs- und Beispielprojekte, sobald sie fertig und f
 | ----- | ------------------- |
 | [**edu-space-de**](https://github.com/edu-space-de) (hier) | Lehr- und Übungsmaterial für Teilnehmende und Studierende |
 | [**contic-de**](https://github.com/contic-de) | Werkzeuge aus Beratung und IT (CONTIC) |
+| [**eilige-edv-de**](https://github.com/eilige-edv-de) | Profil der IT-Umsetzung von CONTIC (eilige-EDV) |
 | [**gseilheimer**](https://github.com/gseilheimer) | Beiträge und Forks bei Projekten Dritter, persönliche Repositories von Gilbert Seilheimer |
 
 ## Kontakt
